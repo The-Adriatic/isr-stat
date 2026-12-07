@@ -1,78 +1,84 @@
 {
   "sources": {
     "surs.sl": {
-      "n": 4878,
-      "built": "2026-11-30T13:27:41.493Z",
-      "seconds": 3
+      "n": 4891,
+      "built": "2026-12-07T13:10:00.683Z",
+      "seconds": 4
     },
     "surs.en": {
-      "n": 4878,
-      "built": "2026-11-30T13:27:44.450Z",
-      "seconds": 3
+      "n": 4891,
+      "built": "2026-12-07T13:10:02.867Z",
+      "seconds": 2
     },
     "eurostat.en": {
-      "n": 8167,
-      "built": "2026-11-30T13:27:56.908Z",
-      "seconds": 12
+      "n": 8168,
+      "built": "2026-12-07T13:10:06.371Z",
+      "seconds": 4
     },
     "ecb.en": {
       "n": 215,
       "built": "2026-11-30T13:27:57.747Z",
-      "seconds": 1
+      "seconds": 1,
+      "error": "Vir trenutno ni dosegljiv.",
+      "tried": "2026-12-07T13:10:07.337Z"
     },
     "oecd.en": {
-      "n": 1554,
-      "built": "2026-11-30T13:27:58.784Z",
+      "n": 1555,
+      "built": "2026-12-07T13:10:08.417Z",
       "seconds": 1
     },
     "imf.en": {
       "n": 233,
-      "built": "2026-11-30T13:27:59.855Z",
+      "built": "2026-12-07T13:10:09.268Z",
       "seconds": 1
     },
     "worldbank.en": {
       "n": 1534,
-      "built": "2026-11-30T13:28:00.526Z",
-      "seconds": 1
+      "built": "2026-12-07T13:10:09.492Z",
+      "seconds": 0
     },
     "ilo.en": {
       "n": 1971,
-      "built": "2026-11-30T13:28:02.109Z",
+      "built": "2026-12-07T13:10:11.213Z",
       "seconds": 2
     },
     "bsi.sl": {
-      "n": 172,
-      "built": "2026-11-30T13:28:58.482Z",
-      "seconds": 56
+      "n": 174,
+      "built": "2026-12-07T13:11:08.946Z",
+      "seconds": 58
     },
     "bsi.en": {
-      "n": 161,
-      "built": "2026-11-30T13:30:05.833Z",
-      "seconds": 67
+      "n": 163,
+      "built": "2026-12-07T13:12:18.132Z",
+      "seconds": 69
     },
     "ask.en": {
       "n": 1611,
-      "built": "2026-11-30T13:32:29.580Z",
-      "seconds": 144
+      "built": "2026-12-07T13:14:47.078Z",
+      "seconds": 149
     },
     "makstat.en": {
       "error": "time budget exceeded",
-      "tried": "2026-11-30T13:41:29.582Z"
+      "tried": "2026-12-07T13:23:47.080Z"
     },
     "makstat.mk": {
       "error": "time budget exceeded",
-      "tried": "2026-11-30T13:50:29.583Z"
+      "tried": "2026-12-07T13:32:47.083Z"
     },
     "dzs.hr": {
       "n": 973,
       "built": "2026-11-30T13:55:48.296Z",
-      "seconds": 319
+      "seconds": 319,
+      "error": "time budget exceeded",
+      "tried": "2026-12-07T13:41:47.086Z"
     },
     "dzs.en": {
       "n": 908,
       "built": "2026-11-30T14:01:15.616Z",
-      "seconds": 327
+      "seconds": 327,
+      "error": "time budget exceeded",
+      "tried": "2026-12-07T13:50:47.088Z"
     }
   },
-  "built": "2026-11-30T14:01:15.616Z"
+  "built": "2026-12-07T13:50:47.088Z"
 }
